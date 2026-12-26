@@ -1,15 +1,393 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
-<title>Asim Ali | Laravel Developer, Backend APIs & Web Applications</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="css/style.css?v=20261114-reference-final">
-<link rel="stylesheet" href="css/neon-portfolio.css?v=20261114-reference-final">
-<link rel="stylesheet" href="css/hero-reference.css?v=20261114-reference-final">
-<link rel="stylesheet" href="css/reference-final.css?v=20261114-slowwalk">
+    <!-- Always start fresh page visits at the top; keep intentional #section links working. -->
+    <script>
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      window.addEventListener('pageshow', function () {
+        if (!window.location.hash) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      });
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asim Ali | Laravel Developer, Backend APIs & Web Applications</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Hire Asim Ali, a Laravel and PHP developer with 4+ years of experience building custom web applications, REST APIs, MySQL systems and business integrations. Available for remote projects worldwide.">
+    <meta name="keywords" content="Asim Ali Laravel developer, hire Laravel developer, remote PHP developer, Laravel backend developer, Laravel API development, custom web applications, MySQL optimization, backend maintenance, Pakistan remote developer">
+    <meta name="author" content="Asim Ali">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://asimgee105.github.io/Portfolio/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://asimgee105.github.io/Portfolio/">
+    <meta property="og:title" content="Hire Asim Ali | Laravel Developer & Backend API Specialist">
+    <meta property="og:description" content="Need Laravel development, API integrations or backend support? Explore Asim Ali’s projects, services and remote collaboration options.">
+    <meta property="og:image" content="https://asimgee105.github.io/Portfolio/img/asim-profile-new.webp">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://asimgee105.github.io/Portfolio/">
+    <meta name="twitter:title" content="Hire Asim Ali | Laravel Developer & Backend API Specialist">
+    <meta name="twitter:description" content="Laravel web applications, REST APIs, MySQL optimization and ongoing backend support for businesses and agencies worldwide.">
+    <meta name="twitter:image" content="https://asimgee105.github.io/Portfolio/img/asim-profile-new.webp">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+
+    <!-- Fonts & Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css?v=20261114-reference-final">
+    <link rel="stylesheet" href="css/neon-portfolio.css?v=20261114-reference-final">
+    <link rel="stylesheet" href="css/hero-reference.css?v=20261114-reference-final">
+    <link rel="stylesheet" href="css/reference-final.css?v=20261114-slowwalk">
+
+    <!-- JSON-LD Structured Data Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Asim Ali",
+      "jobTitle": "Senior Laravel Backend Developer | Full-Stack PHP Developer",
+      "url": "https://asimgee105.github.io/Portfolio/",
+      "image": "https://asimgee105.github.io/Portfolio/img/asim-profile-new.webp",
+      "sameAs": [
+        "https://github.com/asimgee105",
+        "https://www.linkedin.com/in/asim-ali-964b01426",
+        "https://www.upwork.com/freelancers/~01073d80632516b514",
+        "https://fiverr.com/s/DBD9qAy",
+        "https://contra.com/mirza_gee_jdk4bwj0"
+      ],
+      "knowsAbout": ["PHP", "Laravel", "CodeIgniter 3", "RESTful APIs", "System Design", "Scalable Architecture", "Load Balancing", "Redis", "Queues", "MySQL", "JavaScript", "AJAX", "Tailwind CSS", "Bootstrap", "Docker", "CI/CD", "AWS", "Linux", "VPS", "cPanel"]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Do you work with international clients?","acceptedAnswer":{"@type":"Answer","text":"Yes. I am based in Pakistan and available to discuss remote projects and ongoing collaboration with businesses and agencies worldwide."}},
+      {"@type":"Question","name":"What types of projects do you accept?","acceptedAnswer":{"@type":"Answer","text":"Laravel and PHP applications, REST APIs, integrations, MySQL improvements, maintenance and deployment support."}},
+      {"@type":"Question","name":"Can you support an existing application?","acceptedAnswer":{"@type":"Answer","text":"Yes. Share the current stack and issue details so the scope and maintenance or improvement plan can be reviewed."}},
+      {"@type":"Question","name":"How do we start?","acceptedAnswer":{"@type":"Answer","text":"Send a project brief with goals, features, timeline and budget. Deliverables and milestones are agreed before work begins."}}
+    ]}
+    </script>
+
 </head>
+
 <body>
-<p style="text-align:center;padding:3rem;font-size:1.2rem;">Original portfolio is being restored. Please hard refresh (Ctrl+Shift+R) in 1-2 minutes.</p>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">ASIM ALI</div>
+    </div>
+
+    <!-- Canvas Particle Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <a href="#" class="logo">ASIM <span class="text-gradient">ALI</span></a>
+
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#client-services">Work With Me</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#timeline">Journey</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="system-design/index.html">System Design</a></li>
+                <li><a href="#github">GitHub</a></li>
+                <li><a href="blog/index.html">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-controls">
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                <i class="bx bx-sun"></i>
+            </button>
+            <div id="menu-icon" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cinematic Hero Section -->
+    <section class="hero container hero-cinematic" id="home">
+        <div class="hero-content hero-intro reveal-left">
+            <div class="hero-availability"><span class="availability-dot"></span> Available for Remote Work <span class="availability-divider"></span> 4+ Years Experience</div>
+            <span class="hero-kicker">Laravel Developer · Backend Engineer</span>
+            <h1>Hi, I'm <span class="hero-name-gradient">Asim Ali</span></h1>
+            <h2 class="hero-headline">Building <span class="text-gradient">scalable Laravel applications</span> & reliable backends.</h2>
+            <p>I help startups, agencies and growing businesses build custom web applications, REST APIs and SaaS platforms, improve MySQL performance and maintain production PHP/Laravel systems.</p>
+            <div class="hero-btns">
+                <a href="#portfolio" class="btn-primary"><i data-lucide="arrow-up-right"></i> View My Work</a>
+                <a href="#contact" class="btn-secondary"><i data-lucide="send"></i> Contact Me</a>
+                <a href="CV/Asim-Ali-Laravel-PHP-Developer-Resume.pdf" class="hero-resume-link" download="Asim-Ali-Laravel-PHP-Developer-Resume.pdf"><i data-lucide="download"></i> Resume</a>
+            </div>
+            <div class="hero-metrics">
+                <div><strong>4+</strong><span>Years Experience</span></div>
+                <div><strong>15+</strong><span>Projects Built</span></div>
+                <div><strong>10+</strong><span>Happy Clients</span></div>
+                <div><strong>Remote</strong><span>Worldwide</span></div>
+            </div>
+            <div class="social-hero">
+                <a href="https://github.com/asimgee105" target="_blank" rel="noopener noreferrer" aria-label="View GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/asim-ali-964b01426" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://www.upwork.com/freelancers/~01073d80632516b514" target="_blank" rel="noopener noreferrer" aria-label="Hire Me on Upwork"><i class="bx bx-briefcase"></i></a>
+                <a href="https://fiverr.com/s/DBD9qAy" target="_blank" rel="noopener noreferrer" aria-label="Hire Me on Fiverr"><i class="bx bx-link-external"></i></a>
+                <a href="mailto:asimgee105@gmail.com" aria-label="Direct Email"><i class="bx bxl-gmail"></i></a>
+                <a href="https://wa.me/923154936412" target="_blank" rel="noopener noreferrer" aria-label="Direct WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal-right">
+            <div class="hero-visual-glow"></div>
+            <div class="hero-portal"><span></span></div>
+            <div class="hero-portrait-stage">
+                <div class="hero-portrait-shadow"></div>
+                <img class="hero-walking-portrait" src="data:image/webp;base64,UklGRtoiAABXRUJQVlA4WAoAAAAQAAAA/wAAfwEAQUxQSFQUAAAB8Ib/v2qrzbb9/mPMvWFHSKHsTbyxs8UrJy30PONY3EhPP88EqFtypiWKU5fY6fG6e8sJbIinxIVAU48nuOue//H/vViLvcZaWXOM8zhfRcQE4P/vuqLw3ol3eeacYP8uv8Q5AOP/ddG0icd0XDIFhZes8gWA4aNvY+2GVfzzCQAkn0SAYviVO/aSWgYjA7d+7fwB8JJJIjjjsw/sIRlYa4FG8tfHAl5ySBz+kySDGftpqvzdOQMAlz/e4X8YymBsWMnV/3UUvOQO8GWqMWow8k8jAJc3xTu/S2X0oNx68yGQjBF3wBqWbGYgHx/lXLZIBzrWaGgKbR+/DZ8rAgxfQmOTLeycAJ8ngsGz1tLYfNs2HT5HRLp/TSpbUPn7IyEZ4nEmS2NLKh87QCQ/HP4jKFvTbNNQ77JDUDzO1tk1Gvnp8ZclrUUY+PgFgyDZ8REqW/lqFNkxk6GF9oU52SEY9AJD6yh7O0XyAoLF1NYJXNWFzBB0PhxC65ScjQK5MWgtW0h5l7jMgMOFj1nrGNe/GZIZcDh6F61VlI93CHJT/MDHGVpnLnx2oMBClq1idlLemW06FJIfnf4ihhZRfgYOOXpeq4Rw34Ei+dHx4RteoLUIz4ZHbgp69rBVg83t9MiQoa+X2hoWNh4MyQ+P8X1mraH8rPPIkTNpbMnAh98kkiEOo/fQWsFs1wg45KjIQ9RWUH4dHnmCXmuJwLMlUxx+xpZQzkW2vHebWUv8dgAkSyC4n9oS34dDnnqZa61Q2kIUuYKJtBZQXgKfKQ6jdtOapvxB4ZCrDndRm2W2fQR8tnj5XPOUvXDIVofbW8Bmic8WQdcahmYFnoKcGbaV1iTlbwaJZAukWGLaHONL4+GQrx7TGJpitm8cPDLW4bDXGJqhXAqPrHX4UdDmTEeRN17+maEJZvtGwuUNpOMrtHjKXifIHQx8gSGW6Y6T4HIHgqXUWCVnwyN/pDda4H1dTjII0YLdPxiCjFNeigIZ7PyySMbdo8TlELAi2utDRPJHxM3aTou07Ui4/PH4KqMHLu50kjsFTmFpsRh4BYrM8eh+koHRTfeOQ5EzUqB7JQObGPhkDwrJFOc9MPxhKpsa+NxJQOEkO8Q7AINnrKOyyYF753UB8C4rnAdw9KV3vkgGNj2Qz8wa0wnAu0wQ74COKV/fTDIYW9CU3Ldq/mgAzkv6OQ/gLZ9+kqRqYIsGJbn3gStHAvBO0k2cLxzQeeLtW0hTYytbUJK7fnLBAQC8lxRz3qN25KwnSWpg65sqyd/MG9MJQLwXSShxXgDguLOv/vEukmp8g5oGct+qL/31ENR67ySFxHsAOHra9Su3k6QGvqGDkuQr99543qECAN5J8gA4ePyVvZtIMqga3/AWlLUbV944Y3QHklcw5Mwv/pkkgwZjuzTT0khy35PvH9cJSRmRjv8lSVVj27VQKkn7KlzKeFxA1WBs1xZK7jwSLmEKfM5KtnflTPiEESyhtrnSvoAiXQTd62ltTvkrSLp4TKGx7S1LmQKzWba/lZIysqD9mekk+HTB/PZHZa8XSRSRwasZ2h7N3gufKB4fYmAF8HRJFJHOp60KAmciUTwmm7ESnu0SSRKHb1CrgIEz4FPE4aittEpQe8hJinjMorISjXtGwSWIuAeqgspZ8OnhMGIvrSICn+oUSQ6PDzOwKs2mwCeHyIPUyih5R3o4jN1Dq4zANV2QxPAykcbKNG7sSQ/MplbJuu7UcDhyLUOlDE2PW6iskk2HpobgXqsSmk2CT41fsVKUCyQxCixkWS2/gKSFx/9QqyTwN10iKSHoXMNQJQycDp8STt6516xSlM8MEEkIjy9RWa1mJ8Gng+DA5xgqpuRCFOngcT4DK1a5GJIODreZVs89CSEYuIahaoxreyDpcMQWWtXQOBk+FTxOMmPllpyPIh0uoVaPcikkHe6qIuPmI+ESQeT+KmLgDPg0EAx5lVZBaj+DSwOPccoqNq4fBkmED1CriMaT4ZOgwEKWlaS8NBEcvkOtpJI3p4Ggaw1DJSnvhqRBz0ZaJRk3HgmXAB7j+qrAYjDwUhRJMJ3Ktm+0GMq74JPgDpbtj0aLcrdI9QkGrGZod4H3jftPhhhLkAAOx+ygtbuSV+Gt22gNGV85Eq7yPN7HwHZvPNfhXmpDVP7SSeUVWMCy3Rn7xgM/tAhmu4+Dy6KN3cAVjEDjZPjKk9ntL/BPg4ARe8xiTKw+hzup7U65DOIxl6Ex5TchFecwerdZ++uFiPNLqQ2Z8Qz4qruVyvZ3NwQF5rFsiCU/i6LaBPdaFfwATkR6qTGuq75fsf2VnItCMOR1WmPKO+GqrcBnWVbA/JphGyzKz6pvXnUMeoUa4zIUVTe/KuBwmTFimACfQ/NQAIJzt5o1EPjHgyE59Nk6gkepDShXQJA/ysUQwOOvS7OG7oKvvAWVsKzeTAY2NB1F5V1XCSsLEXicTmvAuHcUXMV5nElre8YN3aiZxtBA4OoBkMo7vRI2DoOgwOdYNqD8Hhwqb2oF0Ow8eAiWUBsoORtF9U0o2f6VP4VzOGozrQHTk+GrTjB0Pa3tGXe+FR24mIH9D3zhIEj1da+rAAZ+GJ243soGlHfAofp6NlWB2oOF8yupDV2GIgG6VjG0P+P2ozFiD61/xnI8fOVBsITa/hh4+QFfZmAj64ZCUqC3Eoy7/2hs1GxTTxqsqIS4yhWFJIDDjyvCQkNmm94Fh+ov8MmKiKicD48E9JhMqyTj3hHOpcGEvmpS3u8EKSgYuoFWRaXNQZEEkOIhahUZz4FPA49ZlWS2ewRcGjiM2kurHuUdcEhEcfdTK8ds16h0KDCXZeUoPwuHVPSYTKsa47a/kHQQ9GygVYzavRAko8OxW6uHXxefDh4fo7JazbaOR1JczFAxygcgSImPUCsm8DLxCeEwfCetUgJfOwiSEB7v2lcxyqvgkZCCjkepVaL8OjyS0uFHlWK2dyxcWnj8s4UKCVzVKZIWgp7NtOroCzfAIzGl+DW1MgJ5foJguVVG4PaHhkBSw+NrLCvCuG7cAEFyenxsPasx2JrhSNOBh6+yUAUl56FTksThU9QqUH5PHNJEjt5mVgGBLwyCJAkcbqNWAKnvgU8TcYPvYagA5XQUaYIC17KsgJJ3wqWKLKiEwBcOhiQKFloVkDoBPk08LmKoAuXlKNJE5IDVDJXwU7g0gceMSjBuOQouTQr5MLWdWT0GToNPE48725rR1GrUboNLE/hH2xo3kQyBDFzdCUkRwWHrae3KWH7w8HO/tos0mu0aBZciHhMZQvtadyCAkdPuYZ8qr0aRIiI93yJV29XGYVI44G1Kcsm74FKk9h+eIanWhpT3FyJwBeb2zjsJySqCrn9ZRlLV2k3JBSgAQFDrUgXwAE7879dJqlqbWVQPTrxHyooX4LAZP93MNmt6JnydFPYewNHTl+wzax/GVwdBkgkQ7wBcxtA+lPc4QVq7Tvkrs3ayBKkFwaGbaG3kSvjUgsOt1HZh3PIWuOTymGTWPjZ3QxJsCttG4AMHSHo5HLON1jamwSO9HW6ntgfj7lFwCeYxoc/ag/IRhxQXDF1PaxO3w6cY0PEotU1chiLJPL7YJqgT4BNtEq0dBL5wMCTJBD1raW1AeQcc0lxwD7UtXIYi0TxuZPnGM+4ZDZds0xjeeMqVDqnucMw22huu5I3wqSYY/HobUM5AkWpw8nNqk0zL0CTjvlFwyVbgE01rwcBVAyDJ5jGJ1hTj5lvnP9qkktfDI9kdjttOa0awDwJH76Q1I3BaygFuJbUZxpNcx8BnGJpg3HEMXMJ53MSyCYGPDBKHJdQmKO/zgqS7lNoEKyfCC3qbUnIRirQ7jRbPuH6IOMHypgT+DXzaTWlSN8TjhmYY942CS7tTrQlkOQG+wByW8QJXDYCknOCwjbR4xik185tR8np4pF13kybWfKYZgdOSr2sVQzOmwHv8C0M04/Zj4JIOgqXUeOSEmmlNUK70SHzB4iYol3oRjyuo0UreAJ94BT5nZbTAC+HhcRqtCVejSDyP9zFEM55S58wmGM+GTzyHo7bSYikvgUeB61jGs1OSDw5fp8Yq7T/rzI9n3Hw4JPU8zmOIpfxmnc/EU3vQC9LvCmoks63vgoNgMTUaZ8Enn8iKaIEfhwcEy6MFvn4YXOoJhrxGi2PcMNhJTW805W1wSL9hG+PtGg7XnJJXS5EBg15iiMPAj8I3x3gWfPLBYy41knIJpFmn58FptFjhvuZNzQGH26iRAmfD1yyNxnJCBgh6NtHiWFhUCCA45AWGOMb13ZDk85hkxqjKh4CmrRuSAQ5jS7VYhQCAYCk1ku0eA598EPkFNYpZeSJ8jSyPReUScZIBw37EEIN9XISiBkuiMfBf4ZIPDodupUUwvvQeOEDQtYohltneEXDJJzJsQ4zAF4+FoKZnEy0WlVegSD6P8xgYY1Xh6nWva0Jpn8+C26kRGDgdvt76Jih/BUk9QfFYnJKfQVFvQ1PuzoHu9bQ4C+pJsZLahOvh069nYxzl/YUIAMHSJpRcgCL9utYwxDBu7Ea93iYo3w+fenD4LjXO+p79LG+C2YkZUGA+yzjrhtTxuJllLOOWIyDJ5/E+hji7x8ABKPBxaqzAPx2cBSeZxaBxKjwAj8m0WMrFECS/4PBNtDgT9zNBmzAfPv0Av5IaZ1IdweBXaZGMZ2SBx40smwGRe6nRTs+EGdQ4E+t53MgykvIyFFnwnsA4U/c3jSFSyS9kgaBrDUOMvvH1HI7ZRouj/BUkA+BwK7Ux48ZDITWCwa/HW54HHhcxNEazU+FrHI7dljkOx2yjReCUeh5n0xhrcR4A/mFqjFPrFbiGZaSSn0WRBR5fjhE4Y3+fa8K8bPirPmus5CIUNYLF1GgLMkEwdAOtMVu4v+VNuC4TIB0PmjYU+AH4esuiGc+EzwOPK9lQ4GvD4AAIDvojQ7SJueAwfDutgZJfgQcAh+N30KJNyQUIVlAbUH4LrsZjMo1xjVuPhcsF6W0o8HddInUmNWHjUEgmeNxkZQMMvA6+SYGrDsiIaQyNrTscrmZiNOVSCDLR4ahttAao/CSKmjObsDgf4HAHtSFb6kVQ4DqWkUp+BkVGjNpt1gBp74FHgYVNWJgRcLiD2ojyChQoMDua8nL4jJAxu80aKLlQCjjcTo1kPD0nBEPWs7H5KCC4pwlTs0I6HqY2ELh6sDjB/8YrJ+QEBEsbovJ6eHStYohjXDcUkhW9jQV77c3AsE20WBt7MmNFYzSeBgxdFyvwT4OywuEn1pjyE8D4MpZyGQQZ6fEvDBHuAs6lMVZvXggOedFCY/cAV7GMtjwv4PH3LBtbInIbNdoN8FkBh9uoDT0MPBat5AIUeSEyaCVD/8jw4x8rYwfOgM8LOBz+Cq2BphpPyw44LKU2ohrNuP14uNyQGE00vvImSGYIulYxtIzyXhFkx7BNtJYpeTN8fgxd10LKGfnhMb5swMwsHvXdOXIGja1qfHUIJD9mWOjfzrXrNoRYyntFkB8X96/kl4d0j9hIi1PyZvjsKLCQZf/mAm9aH0v5CRQZcm0jC0R6oplNhM8O1/ltav/mAN3xODU/BEdsY+iP8kagJ1bgy0fA5YbHSYH9Vi5rgrIXgvyYzk3P0vqzsqMZXxOfHQU+z91b2E/jhmEYFu8S5IfgF6GP/S/fjUNjmZ2UH4JDXmeDyg/isEjGLUdAcgPo+MsJX91C60fJhdECnx2YIwOmfOr2zf1S/hDDIil/DkFuepzMRpW90Up+EUWGXFyj/Sm5AMPWxVHOgM+OAl+4+4K//OA2s/0pby2O2xbH7KQM8fjUt6/+wBMhcP/Gh0eeSGNE46bDIRkykWRgv3ff/95xcZSPeuSnx2lhy8wj5m0221+5a/xUhjh3wOeHoOe1vp8OxkyG/ZHjP80yzidQ5Ig8QJ7pu9fS6hn3HXVlHLNT4fMDIrcwnA93L7Ve4HOYG8W46XBIhjict4W9nf56lvVKfh0Loygf9shRh/FPBL4fi7TP6pidFank9fB5cuYtr9lLizawvtozA7EgSuC0XBlz05+N1NtfeZlGKqcDs2MYdxwLlyOQzlufpOruFRteolH5aJfD7VSSZtafwNUDIFnice7999BY12zPu1Hgnhpl/5Xfg0OeOve9h54Mpma0Pp0LL1hmSnLLurXWj9KuQZErGEmj1ZLPDhDxmMnSynlHfPWPZT+MZ8NnChwufmYHazc9+I+FQMQvYVm+/73raPsLYcfRcLkCQXHC5EmTJp96OOoKeh43/mHsx6j7MeVNcMhXj/37GhQ4m7zmmHv6bD/kLQc4yRiI87UiqOtxLXnJUZM20mqMOy4EBPks6HqOPPnAW/cZa5W9cIKMdniXGqccOHMXrSbw6S7JKrjOr7Nv3FGLaay3bwxcXmHEnr3vHPActQ4Dz4XPKjjczoPe8jsLNTt/F3glirzycu3Xp+6msXbXmsDb4fOqkPl//va122g1pPJ+SF45fP8BTOizeiFw7aGQnHIYu2f4m//MwH6eCJ9THv/5Mj5CZf2+lwM/mFdwN/3I/4C0QNL69t11/a5HBopkVCEXfg//8MwW7rdc9pEbz4DPKOA7y07AEeNOuq7PuPHaK6698M0LP+NdRg0eeQuv/MffffWgj/SZ7fzI2MnABZ+AZJPD6Rd++/NXkNzJ/a6edfztp8PlkscF59488s+mm3aYkQwM5O9f+kMnJJvmXTz1iI3kcy+yhsagJC93LpMKXH/r6d8Pxv6HYJt7IHnk8enHlr9Go1l/GPi7A3PJ4bTzH9xjbDTwiUNyCYK3PMvQEI1nwGcSBi7bs5eNB7s4n2Tw2+6hNWIaJuSTx0xq6F/QwD8eDMklkWN+QVJrg2qpRvIXIyDI6X94iv1+6Y4pgCCjRdA54fIfrVhy35PLFn/22qlDAHHIa4/6HajrPbJbfOHEASK+8IJ8F/zfPlZQOCBgDgAAkFsAnQEqAAGAAT7pcLBTqSYlIqOT2eEgHQlnbuFzSBFTMgq6K9HmFO6a5vHV/JWuO3/asH9y8tN/+//9Tz8+k/oL1EemD+3nsjjwrhBoEWdRpWeCQRYUgYwVUwVMEYTZ+v0m3KrUltqvd0oTHQ6Pbwy3G5jDAUusqG3nVUADDCbNu3B6dFGZb/Y3XlfdSVMevNuF9AL2+964EYqITWXZC03KGZmYGskywK8t0ECJAWEcLPQhjPYNvBF93kKZmZmMPlFSPdzRibzSZNYYHVBC15Jw1IMMghkTlupuU0GKqqqqkCS2onT2kPH4jiPfRkgXGWr6eWIYWtihMfBUmtvXCILyykaU0Ng5lJv4DJ2DEBFxeWrviEinp/hraYMg7fnp64RBd/2wsDgmfngnCe1f7774kvNbUrNoOP2sSpVVTuJA8jYDKeooR+HMRToFQQ+vOq8nu7qipGVRIeF8Eu2Z92J3NjDjh9S6ZeaTQpWCddAzafq8XxzuDiofBXc1pbnwmh8eMzLgpYprlU2j2CzxYLT49fPaSgDUFX4jIihekML4g6a+Nd4WuEQXrCMd7AIb6S/dgbtf1oslfp/87rKgLCq9HZoVywF39K3y+CTfHRCevxiQl8KcyIMtDXVdgzDMLI15hdpTZFbH1rszKcHcuDPxdT7loozMvNJzw4w++ErSrLJPu7HaXTW+SgCIApictENVEKI+E1bGqqqqneLbPJamppVKtfrlCZ8Rnoid3d3d0LB7uZj2N5NyxvXdSkdnb+06dmJMjHd3d3dDzMBv7g6sAvBxje/0Vu5zzJgaJLOO1vkrToW8mkzx8d/C1Yvi8ssIaQiIiIiEB6WIatm70P658dbJX/aC3kRO7u7u7m252mtPXC9i4fnVA4IutcIiIiIEhfosZJFVGJdlnIqEg6FAKtZn5K06KMy8tluzD//vL+7ExT1OjUcNGABwrTEkdFi/FVVhIphvxwXaLVN1Prr+NU2AAP7+l5S13LNi6aiyoRxv1WKGgruSIV2k/HYIy/IEcQdAFU90/1wqDRySPR5rg6lSsEET5VF3U+bo03JFotvsbKSTcAH2WjmB882TQP/iDkztYoARVRkQzZI2QaTj76Kci1iAPMw3BHoB3JN9rXbIqXLSHVXPTykPO77gftwTuF686eQcJOL66xYY+ZklDXeRD4bb8xtXMbcPR3Xii+MD90dstMgZPuYHYOnCPO/fxFwDLOr7uHxTioFkjnueG/r+AeceVzYyx8lD+qN5ByY55My2M/acueaq4DPlh8EXtgDEA5drCeIezvqeLZafn1v9AjnhCL07ZqgF3DbHKsT/5/315GOBntFFr9NSZDlA8vWRtRmuxL1VPMFKIkRH89ute0s1q4FwEoH/Z2BGNqrK0ZSBeCb2VZhEgyWL9Sz/XNfN8+9QDYEVk/2TP+OWMS3gMNq/tc0R3J3uj1OOZSYzJiu1thnCuqo2HUXPOq2NoJmXxVPdoHE7d4j/+wCANZgPdKjeZiBs0LWbyE31qjCZBEqyKewnzJ4PbbhI9+TnVd7FfIMH8s8RP+LNEBXyG4xZoz4ppikpO5heZpZR84zYQDc7WRtnr8yv3igCitd6BK0MxTg8Irhgm2BJNzyNKT+viXlP0sb38WwHhx6JrxKxMdWwL9nzpJaqmqeUzPQqdu6ZBZp5j2rFn0o4bur5SXyu65/4SJOyjM8VMhzhTqzvo0EH608EDc3AnHp2R5uzP7BWWyFdixZgn+FA61Wi3qk3aKX5sqHCmxBEUGpsY23H+MSEbETlO1qBnhFSpzs+ls6ZPkqyV4tpKtBV4ToV5sluvhccT8o2KAkFVNbJqUuGq0+xD1q2Ij7JxjxmhGe8z9+a68AGkIGuZvZGnFIJLwNCVbKy/bJriLzTVLZT1drMIp6mCPurWutG6achta/NEKZrJGDLgNmC/q3fAeHZmBGbpq/Ju7ZKwq+uhoqE656DQF1Th+ogJhS9qCOlX2LGRwmkArMa/tfcOeegcLhJQxuqWv9AnZ1A9d3lGLBoaNfDkMmIX1S/cHahuQDYhsNeDXQBkoxlBJm+iYP2jHj+g6K5XeyioNPGaOdcE3lkOAOHeVCdRCsTx464ekgeq0/pQIfnw3k7yxFBe+6ow5E14it/21hVQY1oyINO/MWYRTh5KKC4pr0J16Ilubhv2KacWKI9GkfEGAZ8AFvw5PzRDoGduOxrDz4qwBn+6sM30mptwrZyNClYnoE9kpZDKkBvMZwosiJn/HbUVd2kIpSHbX9axOBA4AURQFsAY/6s9OocigQa2uR/5r/kIfRKmbF4QDuuB28ziPo4e4x9xSBWBiOlsd5O0qqloS15bV9RqMNa8SEnq3jx7nHsx/FjfYZqZxUSDCK9catpNVYBRhqZYCOn+4UuekiUXBtWBIU4dW/R4bAOvi29vv2GooFcg5MkDmYG3piCqDKIw6vNGR9A2tYbdgx15uNUwdkUz2CCXWuh1iln1Fxo4YejacilqIkiX9FmLB+kaoFXBk3AfRq0PZAPduC/fp83RPmlnxWym+VWS0xtsXEz4RbyECW+8QfROkl0nTNRt3TmNxKOTRXhOErP0FF4gsD3xCD3hOESj9V/N89o4NtD/9UHDY005jgTjns/KrEbbJsve6tIkHOFtq6wZXYWNcGfdOw0Wv3SsrLymlvJPGJqdHGO/tc/KFUekXmJ+6uGx4tl3enpuhlmoeHB8Nt1ZTHjs8Xu/iIERhByAlfLaMiODanWbQncPT3eT8BNE5+vykm+TSPYVYIfxt+omWNyKF/wcmwSTD3c3L1wboQjHiz2BHMd6DnizRN8owE+RQQNBlwbmkEUFPGx3lpjTYigpPMutaDDPa8YteqeWLNYZdAb2q+JyXiuyd9jgBJvs11xacY7A0kP88Lja/cWC3drOqJEpvbFv++Cx8wyYW9NLgqjWtUGXCxM2Xp21Ub/bsWXfeIryeJi8Z2Wnrnww46qihHxvbPQ50ixoXlflX/MFWHIiGNw3zKmn0R1AcMGamM+SLgg0bj1eap69hJ2hm/4gvoO29U+iUImuXuIXCajdL34cvNXOLlPMu4Yio2v4rJ69IeE97mAzzyoaum9nV0Szizzc+nPO8f4tNU2eppmxLszLcbna9ddnFDLJgc3y5xfxWKorgGYwSecaZSZNzyEdVYSwdZ4clonL4dDZe16Q0dZlyDqomnj9N/mx3AP4Oo5OLtL5LfoZnvrCAWjbNKF8B0nt5/FZdHYQT7FAZkAQkbq7KYh/+HCbS8z+qy1bDEDQYolYCM5NSD2TXuvB9HXN6aN3/v6MNhSyYoE1k4O73Z5zcKiwTgDGHs7DuBI8R4Oruof83q2bN4Me/vyl3zF/JzANuq/LMkNOZi0GEHYjZm7OqEit/mr4CkAFzPc8Y4wkhH7O3+yADLhgYETiIBJ9ONvzy5LWLgnBTMXBvmlCuopMV9/HHyr6R3+XlAhmhyBaG4156PhWwahdrRi90hPLRvetuEYP9wIf5ogz1B34yisN9MiBnQvwMh6uU9rb1kJ9Cth2xTV+8XYiTD2t4WzMOzwAwjyVQS0vipFZDYlkk8s9+vxiALha/QGF0Y8NCCCF79WMPIlplZK+8eJJ6eJwfxUFUnctR4+/TPACHKuUkbBwBmuHjVg24hVbhB52MZNjjkc7/MTmhsFoFlAinx1x1Z7bS1Y3IupIJzwEWWusAS+0VykXvbJZDWZlNLD1/e9fp4gZN8FBIUTQYiDDlpzZQFxfdkS830C5jiLxP4H414+68vPBM1K8em+QKEFpQKpAE29OvnG9X1GSw3wxEOd9tSl7vucMmZRUaylyFnb64aF4CprwyFGvzIUsWg1QqCpUonDzW5uBgeLMVG36ordUy2y+t8aSkAAEp++jKuCPEdwUObrWoZxZ/8QEJlYwjF6iaP/e72a20VVJFvGAMFp45uT9UgwYQRwdrg0guP2fbVSyvCsiPzHJrB04XDZNfdqZX2uak3NbcRM11CRBA9/1Uvk8hRjudJy93QwDLEXIkgznzrXApW49TS7cln0dShG11SXxYq6qrCBCG/T1FFLIbNN7N+ypoouRrg6YiyIVfNPFKR7VP97FmnaXegRIazn79uxXxPm9cMmazPRZi6xDtbnFLgnnYONf5hfj4+7uBeJLBAAAq9XrlGGZNxuJ8DcQYLGVPCqBmdag+WI9bySRZfd4QqfO+4x8Za3Kt26pXVMoV5oTLbzZbcL7tLJyewprAQ7I6WcMwpN+ZtEpG3/N/+L0rmZC+UmkhEPlJe9K0rr86rYtp4EPsf6sdtTL5AxNJzfOPrMS8fSbEU6CP03x5BcifE7aM6YOebl14yNcLZ5pJ6BTmkNTLxt7Hk49xJwBJZqUOEICQk/M7m07C6aEQ4pgGd4ccBx8joVUv1R4KcZvLoMcYb8StVEYTr98X8J37+Dpwwr4qf5K89YektKLmAktMZis8+7UwRn/c/B6wU/6FZXCnEcJAZQ3t6n7A+rOT2K4mUrRGjB7+RbmXxh59flXPlACE3itwWPt+AW6sfurzgVV90uh6oFhzOV201h6gwYIELN4vUspAdsSNHzJh/BH3BRx8Le6KCQUr9BA2uhDadxKRWyj4xNZluhJrEsxRQp7TRqMC8QnMAWXCTzYHgCEK0gtlRcdJvzcsgD0ZStix02W4zSghNMJ1Lp3s0Sdu9+zzq7Hk3B0MwJTW5OFr0L2RxqjZvz7KqQe7Y+fx0FoalGic2jb1i/pH1jJTSO05UTdLIZftqQtKWPVRkNN2DrGk6p6r+EBzBMKCyZzJzD5hKrkWxmcDYQToGZtBIxPjE97ct0PyFSDlE+gnKFcLwrM0O84OBUYttn1kPIkWYB7qgqU+wVKdmkCUQng4JByfEJZoN2lqv/ZZuM02DMjXzkjdPQAAA=" alt="Asim Ali in a black business suit, walking toward the camera">
+            </div>
+            <div class="hero-tech-card tech-laravel"><b>◈</b><span>Laravel</span></div>
+            <div class="hero-tech-card tech-php"><b>PHP</b><span>Backend</span></div>
+            <div class="hero-tech-card tech-mysql"><b>◉</b><span>MySQL</span></div>
+            <div class="hero-tech-card tech-docker"><b>▣</b><span>Docker</span></div>
+            <div class="hero-tech-card tech-redis"><b>◆</b><span>Redis</span></div>
+            <div class="hero-tech-card tech-livewire"><b>✳</b><span>Livewire</span></div>
+            <div class="hero-visual-caption"><span class="availability-dot"></span> Engineering dependable digital products</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding container" id="about">
+        <div class="about-grid">
+            <div class="about-image reveal-left">
+                <img src="img/asim-workspace-new.webp" alt="Asim Ali working as a Laravel and PHP developer" class="glass" style="padding: 1rem;">
+            </div>
+            <div class="about-info reveal-right">
+                <span class="eyebrow">PROFESSIONAL SUMMARY</span>
+                <h3>Backend-first engineering for <span class="text-gradient">reliable web products</span></h3>
+                <p>Backend-focused Laravel and PHP developer with 4+ years of experience building and maintaining web applications, RESTful APIs, and MySQL databases. Delivered solutions across real estate, business directories, e-commerce, and point-of-sale systems.</p>
+                <p>Skilled in backend development, query optimization, third-party integrations, production deployment, and practical System Design fundamentals for scaling Laravel applications.</p>
+                <div class="stats-grid cv-stats">
+                    <div class="stat-item glass"><div class="stat-number" data-target="4" data-suffix="+">0</div><div class="stat-label">Years Experience</div></div>
+                    <div class="stat-item glass"><div class="stat-number" data-target="4" data-suffix="">0</div><div class="stat-label">Industry Areas</div></div>
+                    <div class="stat-item glass"><div class="stat-number" data-target="2" data-suffix="">0</div><div class="stat-label">Working Languages</div></div>
+                </div>
+                <div style="margin-top:1.5rem"><a href="system-design/index.html" class="btn-secondary"><i data-lucide="workflow"></i> Explore My System Design Lab</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-padding services-section" id="services">
+        <div class="container">
+            <div class="section-title reveal-scale">
+                <span class="eyebrow">WHAT I BUILD & SUPPORT</span>
+                <h2>Modern <span class="text-gradient">Backend Services</span></h2>
+                <p>Laravel/PHP development, APIs, MySQL, responsive frontend work, deployment, production support, and scalable architecture thinking.</p>
+            </div>
+            <div class="services-grid service-lab stagger-grid">
+                <article class="service-card glass"><div class="service-visual"><div class="code-window"><span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span><div class="code-line w80"></div><div class="code-line w55"></div><div class="code-line w68"></div><div class="code-cursor"></div></div><div class="framework-orbit"><span>PHP</span><b>L</b></div></div><div class="service-copy"><div class="service-icon"><i data-lucide="braces"></i></div><h3>Laravel & PHP Development</h3><p>Custom web applications using Laravel, Core PHP, and CodeIgniter 3, with maintainable backend architecture and production-ready workflows.</p></div></article>
+                <article class="service-card glass"><div class="service-visual api-visual"><div class="api-node"><i data-lucide="monitor-smartphone"></i></div><div class="api-track"><span class="packet"></span><span class="packet p2"></span></div><div class="api-node">API</div><div class="api-track"><span class="packet p3"></span></div><div class="api-node"><i data-lucide="cloud"></i></div></div><div class="service-copy"><div class="service-icon"><i data-lucide="network"></i></div><h3>REST APIs & Integrations</h3><p>RESTful API development plus third-party API, payment gateway, and external service integrations that keep systems synchronized.</p></div></article>
+                <article class="service-card glass"><div class="service-visual database-visual"><div class="db-stack"><span></span><span></span><span></span></div><div class="query-beam"><span></span></div><div class="query-chip">SELECT • INDEX • OPTIMIZE</div></div><div class="service-copy"><div class="service-icon"><i data-lucide="database"></i></div><h3>MySQL Database Engineering</h3><p>Database design, indexing, query optimization, and performance tuning for transaction-heavy workflows and growing applications.</p></div></article>
+                <article class="service-card glass"><div class="service-visual frontend-visual"><div class="device-frame desktop-frame"><span></span><span></span><span></span></div><div class="device-frame tablet-frame"><span></span><span></span></div><div class="device-frame mobile-frame"><span></span><span></span><span></span></div></div><div class="service-copy"><div class="service-icon"><i data-lucide="panels-top-left"></i></div><h3>Responsive Frontend Integration</h3><p>Responsive interfaces using JavaScript, AJAX, HTML5, CSS3, Tailwind CSS, and Bootstrap, connected cleanly to backend workflows.</p></div></article>
+                <article class="service-card glass"><div class="service-visual devops-visual"><div class="deploy-source"><i data-lucide="git-branch"></i></div><div class="deploy-road"><span class="deploy-pulse"></span></div><div class="deploy-cloud"><i data-lucide="cloud-cog"></i></div><div class="server-rack"><span></span><span></span><span></span></div></div><div class="service-copy"><div class="service-icon"><i data-lucide="cloud-cog"></i></div><h3>Deployment & DevOps</h3><p>Docker, CI/CD, AWS, Git/GitHub, Linux, VPS, cPanel, Composer, and npm workflows for practical production deployments.</p></div></article>
+                <article class="service-card glass"><div class="service-visual support-visual"><div class="health-ring"><i data-lucide="wrench"></i></div><div class="health-chart"><span></span><span></span><span></span><span></span><span></span></div><div class="status-pill"><span></span> Production healthy</div></div><div class="service-copy"><div class="service-icon"><i data-lucide="shield-check"></i></div><h3>Maintenance & Production Reliability</h3><p>Bug fixing, testing support, code review collaboration, production troubleshooting, and ongoing reliability improvements.</p></div></article>
+            </div>
+            <div class="section-cta reveal-scale" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a href="system-design/index.html" class="btn-primary"><i data-lucide="workflow"></i> Open System Design Lab</a><a href="#contact" class="btn-primary"><i data-lucide="message-square-more"></i> Discuss Your Project</a></div>
+        </div>
+    </section>
+
+
+    <section class="section-padding container" id="client-services">
+      <div class="section-title reveal-scale"><span class="eyebrow">WORK WITH ME</span><h2>Practical <span class="text-gradient">Solutions for Your Business</span></h2><p>Project-based development and ongoing technical support for businesses, startups and digital agencies worldwide.</p></div>
+      <div class="projects-grid stagger-grid">
+        <article class="project-card glass"><div class="project-content"><div class="service-icon"><i data-lucide="code-2"></i></div><h3>Custom Laravel Applications</h3><p>Business portals, admin dashboards, internal tools and MVP backends built around your workflows.</p><div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">PHP</span><span class="project-tag">MySQL</span></div></div></article>
+        <article class="project-card glass"><div class="project-content"><div class="service-icon"><i data-lucide="workflow"></i></div><h3>REST APIs & Integrations</h3><p>API development, authentication, payment and third-party integrations, webhooks and data synchronization.</p><div class="project-tags"><span class="project-tag">REST APIs</span><span class="project-tag">Integrations</span><span class="project-tag">Webhooks</span></div></div></article>
+        <article class="project-card glass"><div class="project-content"><div class="service-icon"><i data-lucide="wrench"></i></div><h3>Maintenance & Backend Rescue</h3><p>Investigate bugs, improve existing PHP/Laravel code, optimize queries and support production deployments.</p><div class="project-tags"><span class="project-tag">Bug Fixes</span><span class="project-tag">Optimization</span><span class="project-tag">Support</span></div></div></article>
+        <article class="project-card glass"><div class="project-content"><div class="service-icon"><i data-lucide="database"></i></div><h3>Database & Performance</h3><p>MySQL schema design, indexing, query review and practical performance improvements based on evidence.</p><div class="project-tags"><span class="project-tag">MySQL</span><span class="project-tag">Indexing</span><span class="project-tag">Performance</span></div></div></article>
+        <article class="project-card glass"><div class="project-content"><div class="service-icon"><i data-lucide="container"></i></div><h3>Deployment & Delivery Support</h3><p>Docker workflows, GitHub collaboration, CI/CD setup and deployment troubleshooting.</p><div class="project-tags"><span class="project-tag">Docker</span><span class="project-tag">CI/CD</span><span class="project-tag">Linux</span></div></div></article>
+        <article class="project-card glass"><div class="project-content"><div class="service-icon"><i data-lucide="handshake"></i></div><h3>Agency & White-label Support</h3><p>Flexible backend development support for agencies that need an additional Laravel developer for scoped projects.</p><div class="project-tags"><span class="project-tag">Remote</span><span class="project-tag">Contract</span><span class="project-tag">Agency Support</span></div></div></article>
+      </div>
+      <div class="section-cta reveal-scale" style="text-align:center;margin-top:2rem"><p>Share your requirements, expected timeline and budget to start a project discussion.</p><a href="#contact" class="btn-primary"><i data-lucide="send"></i> Request a Project Discussion</a></div>
+    </section>
+
+
+    <!-- Pricing Section -->
+    <section class="section-padding pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-title reveal-scale">
+          <span class="eyebrow">CLEAR WAYS TO WORK TOGETHER</span>
+          <h2>Flexible <span class="text-gradient">Project Packages</span></h2>
+          <p>Every project is scoped around its features, complexity and delivery requirements. Final pricing is confirmed after reviewing the brief.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card glass"><span class="pricing-label">STARTER</span><h3>Backend Fixes</h3><p class="pricing-desc">For existing websites that need focused improvements.</p><ul><li>Bug investigation and fixes</li><li>Laravel/PHP code improvements</li><li>MySQL query review</li><li>Deployment assistance</li></ul><a class="btn-secondary" href="#contact">Discuss this package <i data-lucide="arrow-up-right"></i></a></article>
+          <article class="pricing-card pricing-featured glass"><span class="pricing-label">MOST REQUESTED</span><h3>Web Application</h3><p class="pricing-desc">For businesses building a custom Laravel product.</p><ul><li>Custom Laravel modules</li><li>Admin panels and dashboards</li><li>REST API development</li><li>Database design and integrations</li></ul><a class="btn-primary" href="#contact">Discuss this package <i data-lucide="arrow-up-right"></i></a></article>
+          <article class="pricing-card glass"><span class="pricing-label">ONGOING SUPPORT</span><h3>Dedicated Backend</h3><p class="pricing-desc">For teams that need reliable development support.</p><ul><li>Monthly development capacity</li><li>Maintenance and monitoring support</li><li>Feature development and reviews</li><li>Async progress updates</li></ul><a class="btn-secondary" href="#contact">Discuss this package <i data-lucide="arrow-up-right"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section-padding container" id="skills">
+        <div class="section-title reveal-scale"><span class="eyebrow">CV TECHNICAL SKILLS</span><h2>Technical <span class="text-gradient">Stack</span></h2><p>The technologies and engineering areas I use and study in practical projects.</p></div>
+        <div class="skills-wrapper cv-skills-grid">
+            <div class="skills-category-box glass reveal-left"><h3><i class="bx bx-server text-gradient"></i> Backend</h3><div class="skills-list"><span class="project-tag">PHP</span><span class="project-tag">Laravel</span><span class="project-tag">CodeIgniter 3</span><span class="project-tag">RESTful APIs</span><span class="project-tag">Laravel Sanctum</span><span class="project-tag">Events & Listeners</span><span class="project-tag">Queues & Jobs</span><span class="project-tag">Policies</span><span class="project-tag">Rate Limiting</span></div></div>
+            <div class="skills-category-box glass reveal-right"><h3><i class="bx bx-code-block text-gradient"></i> Frontend</h3><div class="skills-list"><span class="project-tag">JavaScript</span><span class="project-tag">AJAX</span><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span><span class="project-tag">Tailwind CSS</span><span class="project-tag">Bootstrap</span></div></div>
+            <div class="skills-category-box glass reveal-left"><h3><i class="bx bx-data text-gradient"></i> Databases</h3><div class="skills-list"><span class="project-tag">MySQL</span><span class="project-tag">Database Design</span><span class="project-tag">Indexing</span><span class="project-tag">Transactions</span><span class="project-tag">Query Optimization</span><span class="project-tag">Read Replicas</span><span class="project-tag">Performance Tuning</span></div></div>
+            <div class="skills-category-box glass reveal-right"><h3><i class="bx bx-cog text-gradient"></i> DevOps & Tools</h3><div class="skills-list"><span class="project-tag">Docker</span><span class="project-tag">CI/CD</span><span class="project-tag">GitHub Actions</span><span class="project-tag">AWS</span><span class="project-tag">Git</span><span class="project-tag">GitHub</span><span class="project-tag">Linux</span><span class="project-tag">Nginx</span><span class="project-tag">PHP-FPM</span><span class="project-tag">VPS</span><span class="project-tag">Composer</span><span class="project-tag">npm</span></div></div>
+            <div class="skills-category-box glass reveal-left"><h3><i class="bx bx-network-chart text-gradient"></i> System Design & Scalability</h3><div class="skills-list"><span class="project-tag">Load Balancing</span><span class="project-tag">Horizontal Scaling</span><span class="project-tag">Redis Caching</span><span class="project-tag">Queue Workers</span><span class="project-tag">Idempotency</span><span class="project-tag">Database Scaling</span><span class="project-tag">WebSockets</span><span class="project-tag">Laravel Reverb</span><span class="project-tag">CDN / Edge</span><span class="project-tag">Observability</span></div><div style="margin-top:1rem"><a href="system-design/index.html" class="project-link"><i data-lucide="external-link"></i> Open interactive System Design Lab</a></div></div>
+        </div>
+        <div class="language-strip glass reveal-scale"><div><i data-lucide="languages"></i><span><strong>English</strong><small>Professional Working</small></span></div><div><i data-lucide="message-circle"></i><span><strong>Urdu</strong><small>Native</small></span></div></div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="section-padding" id="timeline" style="background: var(--bg-secondary);"><div class="container"><div class="section-title reveal-scale"><span class="eyebrow">CV EXPERIENCE & EDUCATION</span><h2>Professional <span class="text-gradient">Timeline</span></h2><p>Experience and education dates aligned with my current CV.</p></div><div class="timeline">
+        <div class="timeline-item left reveal-left"><div class="timeline-content glass"><div class="timeline-date">Aug 2025 - Present</div><h3>Full-Stack Freelance Developer</h3><div class="timeline-institution">Fiverr / Self-Employed</div><ul><li>Develop custom web applications for international clients using Laravel, Core PHP, and CodeIgniter 3.</li><li>Build responsive interfaces with Tailwind CSS, Bootstrap, JavaScript, and AJAX.</li><li>Develop RESTful APIs, optimize database schemas, and deploy applications to production VPS environments.</li></ul></div></div>
+        <div class="timeline-item right reveal-right"><div class="timeline-content glass"><div class="timeline-date">2022 - Aug 2025</div><h3>Backend Developer</h3><div class="timeline-institution">HaddockSoft</div><ul><li>Developed and maintained enterprise web applications using PHP, Laravel, and CodeIgniter 3.</li><li>Designed MySQL schemas and optimized queries for transaction-heavy application workflows.</li><li>Integrated payment gateways and third-party APIs; collaborated on code review, testing, and production reliability.</li></ul></div></div>
+        <div class="timeline-item left reveal-left"><div class="timeline-content glass"><div class="timeline-date">2022 - 2023</div><h3>Backend Developer (Intern)</h3><div class="timeline-institution">POS Project</div><ul><li>Built PHP and MySQL backend modules for a multi-user point-of-sale management platform.</li><li>Developed RESTful APIs connecting sales, inventory, and reporting modules.</li></ul></div></div>
+        <div class="timeline-item right reveal-right"><div class="timeline-content glass"><div class="timeline-date">2024 - Present</div><h3>BS Computer Science</h3><div class="timeline-institution">Govt. Postgraduate College, Sahiwal</div><p class="timeline-note">Currently in progress.</p></div></div>
+        <div class="timeline-item left reveal-left"><div class="timeline-content glass"><div class="timeline-date">Completed 2022</div><h3>Intermediate (FSc)</h3><div class="timeline-institution">Govt. Postgraduate College, Sahiwal</div></div></div>
+    </div></div></section>
+
+    <!-- Projects Section -->
+    <section class="section-padding container" id="portfolio"><div class="section-title reveal-scale"><span class="eyebrow">SELECTED PROJECTS FROM CV</span><h2>Project <span class="text-gradient">Experience</span></h2><p>Representative work listed in my current CV, plus practical architecture studies based on my GitHub projects.</p></div><div class="projects-grid cv-projects-grid stagger-grid">
+        <article class="project-card glass cv-project-card"><div class="project-img"><img src="img/portfolio pics/apnasahiwal.webp" alt="ApnaSahiwal.com business directory" loading="lazy"></div><div class="project-content"><div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">MySQL</span><span class="project-tag">JavaScript</span><span class="project-tag">AJAX</span><span class="project-tag">Tailwind CSS</span></div><h3>ApnaSahiwal.com</h3><p>Built a business directory with dynamic categories, search, and an admin management panel.</p><a href="https://apnasahiwal.com" target="_blank" rel="noopener noreferrer" class="project-link"><i data-lucide="external-link"></i> Visit project</a></div></article>
+        <article class="project-card glass cv-project-card"><div class="project-img"><img src="img/portfolio pics/Luxliving.webp" alt="LuxLiving and One Earth Properties" loading="lazy"></div><div class="project-content"><div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">CodeIgniter 3</span><span class="project-tag">MySQL</span><span class="project-tag">REST APIs</span></div><h3>LuxLiving / One Earth Properties</h3><p>Developed property listing modules, inquiry tracking workflows, and backend search components.</p></div></article>
+        <article class="project-card glass cv-project-card"><div class="project-img"><img src="img/portfolio pics/oshaacademy.webp" alt="OSHAAcademy.us and AllToolPro" loading="lazy"></div><div class="project-content"><div class="project-tags"><span class="project-tag">PHP</span><span class="project-tag">Laravel</span><span class="project-tag">REST APIs</span><span class="project-tag">MySQL</span></div><h3>OSHAAcademy.us / AllToolPro</h3><p>Developed backend modules, user workflows, and APIs for compliance and web utility platforms.</p></div></article>
+        <article class="project-card glass cv-project-card"><div class="project-img project-collage"><img src="img/portfolio pics/skillfulsahiwal-image.webp" alt="Skillful Sahiwal" loading="lazy"><img src="img/portfolio pics/ibazar.webp" alt="iBazar" loading="lazy"><img src="img/portfolio pics/point-of-sale.webp" alt="POS System" loading="lazy"></div><div class="project-content"><div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">PHP</span><span class="project-tag">MySQL</span></div><h3>Skillful Sahiwal / iBazar / POS System</h3><p>Worked on learning management, e-commerce, and POS applications covering user workflows, orders, payment integration, and inventory management.</p></div></article>
+        <article class="project-card glass cv-project-card"><div class="project-content"><div class="project-tags"><span class="project-tag">Laravel 13</span><span class="project-tag">50 Tools</span><span class="project-tag">Custom CMS</span><span class="project-tag">SEO</span><span class="project-tag">Security</span><span class="project-tag">CI/CD</span></div><h3>ToolNova — Online Utility Platform</h3><p>Built a custom browser-first utility platform with 50 working PDF, image, calculator, converter, text, developer, color and generator tools. Includes a custom responsive admin/CMS, global search, hero management, dynamic SEO, security headers, rate limiting, scheduled database backups and GitHub Actions CI.</p><a href="system-design/toolnova.html" class="project-link"><i data-lucide="network"></i> View ToolNova System Design</a></div></article>
+        <article class="project-card glass cv-project-card"><div class="project-content"><div class="project-tags"><span class="project-tag">System Design</span><span class="project-tag">Laravel</span><span class="project-tag">Scaling</span><span class="project-tag">Redis</span><span class="project-tag">Queues</span></div><h3>Interactive System Design Lab</h3><p>Visual architecture case studies based on my Laravel projects, explaining 1 user → 100 users → 1M users → 10M users, including app-server counts, load balancers, cache, workers, databases, WebSockets and edge layers.</p><a href="system-design/index.html" class="project-link"><i data-lucide="network"></i> Open System Design Lab</a></div></article>
+    </div></section>
+
+    <!-- GitHub Section -->
+    <section class="section-padding" id="github" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-title reveal-scale">
+                <h2>GitHub <span class="text-gradient">Activity</span></h2>
+                <p>Live stats pulled dynamically from my open-source repositories using GitHub API</p>
+                <div style="margin-top:1rem"><a href="system-design/index.html" class="btn-secondary"><i data-lucide="workflow"></i> View Architecture Notes</a></div>
+            </div>
+
+            <div class="github-grid">
+                <div class="github-profile-card glass reveal-left">
+                    <img id="github-avatar" src="" alt="GitHub User Avatar" class="github-avatar">
+                    <h3 id="github-name">...</h3>
+                    <p id="github-username">@...</p>
+                    <p id="github-bio" style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.5rem;">...</p>
+                    
+                    <div class="github-stats-row">
+                        <div class="github-stat"><span id="github-repos-count">0</span><span>Repos</span></div>
+                        <div class="github-stat"><span id="github-stars-count">0</span><span>Stars</span></div>
+                        <div class="github-stat"><span id="github-followers">0</span><span>Followers</span></div>
+                    </div>
+                </div>
+
+                <div id="github-repos" class="github-repos-list reveal-right">
+                    <div class="github-repo-card glass" style="height: 180px; justify-content: center; align-items: center;"><span class="loader-spinner" style="width: 30px; height: 30px; border-width: 3px;"></span></div>
+                    <div class="github-repo-card glass" style="height: 180px; justify-content: center; align-items: center;"><span class="loader-spinner" style="width: 30px; height: 30px; border-width: 3px;"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Showcase Section -->
+    <section class="section-padding container" id="ai">
+        <div class="section-title reveal-scale"><h2>AI Engineering <span class="text-gradient">Showcase</span></h2><p>Interact with my system console simulator to inspect my AI credentials and integrations</p></div>
+        <div class="ai-terminal glass reveal-scale">
+            <div class="terminal-header"><div class="terminal-buttons"><div class="terminal-btn close"></div><div class="terminal-btn minimize"></div><div class="terminal-btn maximize"></div></div><div class="terminal-title">system-console - visitor@asim-dev:~ - bash</div></div>
+            <div class="terminal-body" id="terminal-body"></div>
+            <div class="terminal-input-line" style="padding: 0 1.5rem 1.5rem;"><span class="terminal-prompt" style="font-family: 'Courier New', Courier, monospace; font-size: 0.9rem;">visitor@asim-dev:~$</span><input type="text" id="terminal-input" class="terminal-input" placeholder="Type help..." autofocus autocomplete="off"></div>
+        </div>
+    </section>
+
+
+    <section class="section-padding container" id="project-faq">
+      <div class="section-title reveal-scale"><span class="eyebrow">COMMON QUESTIONS</span><h2>Working <span class="text-gradient">Together</span></h2></div>
+      <div class="projects-grid">
+        <article class="project-card glass"><div class="project-content"><h3>Do you work with international clients?</h3><p>Yes. I am based in Pakistan and available to discuss remote projects and ongoing collaboration with businesses and agencies worldwide.</p></div></article>
+        <article class="project-card glass"><div class="project-content"><h3>What types of projects do you accept?</h3><p>Laravel/PHP applications, REST APIs, integrations, MySQL improvements, maintenance and deployment support. Each engagement starts with a review of scope and requirements.</p></div></article>
+        <article class="project-card glass"><div class="project-content"><h3>Can you support an existing application?</h3><p>Yes. Share the current stack, issue details and access arrangements. I can review the scope and propose a suitable maintenance or improvement plan.</p></div></article>
+        <article class="project-card glass"><div class="project-content"><h3>How do we start?</h3><p>Send a short project brief with goals, required features, timeline and budget. We can then agree on milestones and deliverables before work begins.</p></div></article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding" id="contact" style="background: var(--bg-secondary);">
+        <div class="container contact-container">
+            <div class="contact-info reveal-left">
+                <h3>Let's discuss <span class="text-gradient">Your Project</span></h3>
+                <p>Have a Laravel/PHP project, REST API, MySQL database task, deployment requirement, scalable architecture question, or remote opportunity? Send me the project details and I will review the requirements.</p>
+                <div class="contact-item"><div class="contact-icon"><i data-lucide="mail"></i></div><div><h5>Direct Email</h5><p><a href="mailto:asimgee105@gmail.com">asimgee105@gmail.com</a></p></div></div>
+                <div class="contact-item"><div class="contact-icon"><i data-lucide="phone"></i></div><div><h5>Phone / WhatsApp</h5><p><a href="https://wa.me/923154936412" target="_blank" rel="noopener noreferrer">+92 315-4936412</a></p></div></div>
+                <div class="contact-item"><div class="contact-icon"><i data-lucide="map-pin"></i></div><div><h5>Work Location</h5><p>Pakistan (Remote)</p></div></div>
+                <div class="social-contact" style="display: flex; gap: 1rem; margin-top: 2rem;">
+                    <a href="https://github.com/asimgee105" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.5rem; transition: var(--transition);" aria-label="View GitHub"><i class="bx bxl-github"></i></a>
+                    <a href="https://www.linkedin.com/in/asim-ali-964b01426" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.5rem; transition: var(--transition);" aria-label="Connect on LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="https://www.upwork.com/freelancers/~01073d80632516b514" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.5rem; transition: var(--transition);" aria-label="Hire Me on Upwork"><i class="bx bx-briefcase"></i></a>
+                    <a href="https://fiverr.com/s/DBD9qAy" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.5rem; transition: var(--transition);" aria-label="Hire Me on Fiverr"><i class="bx bx-link-external"></i></a>
+                    <a href="https://contra.com/mirza_gee_jdk4bwj0" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.5rem; transition: var(--transition);" aria-label="View Contra Profile"><i class="bx bx-user-voice"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form glass reveal-right" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="9d34fb05-728b-4a57-b088-b4b613ce4607">
+                <input type="hidden" name="redirect" value="https://asimgee105.github.io/Portfolio/#contact">
+                <input type="hidden" name="subject" value="New Portfolio Contact Submission">
+                <div class="form-group"><label for="contact-name" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">Full Name</label><input type="text" id="contact-name" placeholder="Full Name" name="name" required><span class="form-error" id="name-error">Please fill in your name.</span></div>
+                <div class="form-group"><label for="contact-email" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">Email Address</label><input type="email" id="contact-email" placeholder="Email Address" name="email" required><span class="form-error" id="email-error">Please fill in a valid email.</span></div>
+                <div class="form-group"><label for="contact-company" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">Company Name</label><input type="text" id="contact-company" placeholder="Company / Agency Name" name="company"></div>
+                <div class="form-group"><label for="contact-project-type" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">Project Type</label><select id="contact-project-type" name="project_type" style="width:100%;padding:.8rem 1rem;border-radius:var(--border-radius);border:1px solid var(--glass-border);background:var(--glass-bg);color:var(--text-primary);font-family:inherit;font-size:.95rem;margin-bottom:.5rem;outline:none;transition:var(--transition);"><option value="" disabled selected style="background:var(--bg-secondary);">Select Project Type</option><option value="Laravel / PHP Development" style="background:var(--bg-secondary);">Laravel & PHP Development</option><option value="System Design / Scalability" style="background:var(--bg-secondary);">System Design & Scalability</option><option value="Bug Fixing & Maintenance" style="background:var(--bg-secondary);">Bug Fixing & Maintenance</option><option value="API Integration" style="background:var(--bg-secondary);">API Development & Integration</option><option value="Database Optimization" style="background:var(--bg-secondary);">Database Optimization</option><option value="Monthly Contract / Support" style="background:var(--bg-secondary);">Monthly Contract / Support</option><option value="Other Project" style="background:var(--bg-secondary);">Other Web Project</option></select></div>
+                <div class="form-group"><label for="contact-budget" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">Budget Range</label><select id="contact-budget" name="budget_range" style="width:100%;padding:.8rem 1rem;border-radius:var(--border-radius);border:1px solid var(--glass-border);background:var(--glass-bg);color:var(--text-primary);font-family:inherit;font-size:.95rem;margin-bottom:.5rem;outline:none;transition:var(--transition);"><option value="" disabled selected style="background:var(--bg-secondary);">Select Budget Range</option><option value="Under $500" style="background:var(--bg-secondary);">Under $500</option><option value="$500 - $1,500" style="background:var(--bg-secondary);">$500 - $1,500</option><option value="$1,500 - $5,000" style="background:var(--bg-secondary);">$1,500 - $5,000</option><option value="$5,000+" style="background:var(--bg-secondary);">$5,000+</option><option value="Hourly / Monthly Contract" style="background:var(--bg-secondary);">Hourly / Monthly Contract</option></select></div>
+                <div class="form-group"><label for="contact-message" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">Your Message</label><textarea id="contact-message" placeholder="Your Message / Project Details" rows="5" name="message" required></textarea><span class="form-error" id="message-error">Please type a message.</span></div>
+                <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content" style="display:flex;flex-direction:column;align-items:center;gap:1.5rem;padding:2rem 1.5rem 1rem;">
+            <div class="footer-logo" style="font-family:'Outfit',sans-serif;font-size:1.5rem;font-weight:800;">ASIM <span class="text-gradient">ALI</span></div>
+            <p style="color:var(--text-secondary);font-size:.95rem;margin-top:-.5rem;">Laravel & PHP Backend Developer</p>
+            <div class="footer-links" style="display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;font-size:.95rem;">
+                <a href="#home" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);">Home</a>
+                <a href="#about" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);">About</a>
+                <a href="#skills" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);">Skills</a>
+                <a href="#services" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);">Services</a>
+                <a href="#portfolio" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);">Projects</a>
+                <a href="system-design/index.html" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);">System Design Lab</a>
+                <a href="CV/Asim-Ali-Laravel-PHP-Developer-Resume.pdf" download="Asim-Ali-Laravel-PHP-Developer-Resume.pdf" style="color:var(--text-secondary);text-decoration:none;transition:var(--transition);display:flex;align-items:center;gap:.25rem;"><i class="bx bx-download" style="font-size:1rem;"></i> Download Resume</a>
+            </div>
+            <div class="footer-socials" style="display:flex;gap:1.25rem;font-size:1.3rem;">
+                <a href="https://github.com/asimgee105" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);transition:var(--transition);" aria-label="View GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/asim-ali-964b01426" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);transition:var(--transition);" aria-label="Connect on LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://www.upwork.com/freelancers/~01073d80632516b514" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);transition:var(--transition);" aria-label="Hire Me on Upwork"><i class="bx bx-briefcase"></i></a>
+                <a href="https://fiverr.com/s/DBD9qAy" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);transition:var(--transition);" aria-label="Hire Me on Fiverr"><i class="bx bx-link-external"></i></a>
+                <a href="https://contra.com/mirza_gee_jdk4bwj0" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);transition:var(--transition);" aria-label="View Contra Profile"><i class="bx bx-user-voice"></i></a>
+            </div>
+            <p style="font-size:.85rem;color:var(--text-secondary);margin-top:1rem;">&copy; <span id="current-year">2026</span> Asim Ali. All Rights Reserved. Optimized for search engines.</p>
+        </div>
+        <a href="#home" class="back-to-top" style="position:fixed;bottom:2rem;right:2rem;background:var(--text-primary);color:var(--bg-primary);width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:var(--shadow);z-index:99;transition:var(--transition);opacity:0;pointer-events:none;" id="back-to-top-btn" aria-label="Back to top"><i class="bx bx-up-arrow-alt" style="font-size:1.5rem;"></i></a>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal"><div class="modal-content glass"><button class="modal-close-btn" aria-label="Close modal"><i class="bx bx-x"></i></button><div id="modal-project-body" class="modal-body"></div></div></div>
+
+    <!-- Scripts -->
+    <script>lucide.createIcons();</script>
+    <script src="js/script.js?v=20261114-visiblefix"></script>
 </body>
 </html>
